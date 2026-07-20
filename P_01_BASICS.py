@@ -1,0 +1,1 @@
+print ("im genuinley so bored ")
